@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
-  "built_at": "2026-12-01T04:08:20.521191+00:00",
-  "corpus_total": 1097,
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T04:07:44.667503+00:00",
+  "corpus_total": 1100,
   "gl_mirror": "not_run",
   "blobs_snapshot": "skipped_no_push",
   "source": "netlify",
